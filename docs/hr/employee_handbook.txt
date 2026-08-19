@@ -1,0 +1,48 @@
+# TechCorp Employee Handbook
+## Department: Human Resources
+## Access Level: HR, Executive
+
+### Leave Policy
+
+Employees are entitled to the following leave:
+- **Annual Leave**: 20 days per year, accrued monthly
+- **Sick Leave**: 10 days per year, no carryover
+- **Maternity Leave**: 26 weeks fully paid
+- **Paternity Leave**: 2 weeks fully paid
+- **Bereavement Leave**: 5 days for immediate family
+
+Leave requests must be submitted at least 2 weeks in advance via the HR portal.
+Emergency leave can be requested directly with your manager.
+
+### Compensation & Benefits
+
+- Salaries are reviewed annually every April
+- Performance bonuses are paid in December (up to 20% of base salary)
+- Health insurance covers employee + spouse + 2 children
+- Provident Fund: 12% employer contribution
+- Meal allowance: ₹3,000/month
+
+### Performance Review Process
+
+Performance reviews are conducted bi-annually — June and December.
+Ratings: Exceeds Expectations / Meets Expectations / Needs Improvement.
+Employees rated "Needs Improvement" for two consecutive cycles enter a PIP.
+
+### Disciplinary Policy
+
+First offense: Verbal warning (documented)
+Second offense: Written warning
+Third offense: Final warning or termination
+Gross misconduct: Immediate termination
+
+### Confidential Salary Bands (HR Only)
+
+- Junior Engineer: ₹8L - ₹15L
+- Senior Engineer: ₹15L - ₹28L
+- Engineering Manager: ₹28L - ₹45L
+- Director: ₹45L - ₹80L
+- VP: ₹80L - ₹1.5Cr
+
+### Employee SSN / PAN Records
+These are stored securely in the HR system. PAN numbers and Aadhaar
+details are never to be shared outside HR without explicit written consent.

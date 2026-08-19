@@ -1,0 +1,45 @@
+# TechCorp Finance Policy
+## Department: Finance
+## Access Level: Finance, Executive
+
+### Expense Reimbursement Policy
+
+All business expenses must be submitted within 30 days of incurrence.
+Expenses submitted after 30 days will not be reimbursed.
+
+#### Travel Expenses
+- **Flights**: Economy class for domestic, business class for international >8hrs
+- **Hotels**: Up to ₹8,000/night domestic, $200/night international
+- **Per diem**: ₹1,500/day domestic, $75/day international
+- **Local transport**: Actuals up to ₹500/day (cab receipts required)
+
+#### Entertainment Expenses
+- Client meals: Up to ₹5,000 per person
+- Team meals: Up to ₹2,500 per person
+- Alcohol: Not reimbursable unless client entertainment (max ₹2,000)
+
+#### Equipment & Software
+- Hardware purchases >₹10,000 require Finance Director approval
+- Software subscriptions >₹5,000/year require CTO + Finance approval
+- All equipment is company property and must be returned on exit
+
+### Q3 2026 Budget Summary (Confidential)
+
+| Department | Allocated | Spent | Remaining |
+|---|---|---|---|
+| Engineering | ₹2.4Cr | ₹1.8Cr | ₹0.6Cr |
+| Sales | ₹1.2Cr | ₹0.9Cr | ₹0.3Cr |
+| HR | ₹0.8Cr | ₹0.5Cr | ₹0.3Cr |
+| Marketing | ₹1.0Cr | ₹1.1Cr | -₹0.1Cr (over budget) |
+
+Marketing is currently over budget by ₹10L. A budget review meeting
+is scheduled for August 15th with the CFO.
+
+### Vendor Payment Terms
+Standard payment terms: Net 30
+Strategic vendors: Net 15
+New vendors: Payment on delivery for first 3 invoices
+
+### Banking Details (Strictly Confidential)
+Company account details and routing numbers are available only to
+Finance team members with Level 3 clearance. Contact CFO directly.

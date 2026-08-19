@@ -1,0 +1,62 @@
+# TechCorp System Architecture
+## Department: Engineering
+## Access Level: Engineering, Executive
+
+### Tech Stack Overview
+
+**Frontend**: React 18, TypeScript, Tailwind CSS
+**Backend**: FastAPI (Python 3.11), Node.js microservices
+**Database**: PostgreSQL (primary), Redis (cache), MongoDB (documents)
+**Infrastructure**: AWS (EKS, RDS, S3, CloudFront)
+**CI/CD**: GitHub Actions → ECR → EKS
+**Monitoring**: Datadog, PagerDuty, Sentry
+
+### Microservices Architecture
+
+```
+API Gateway (Kong)
+├── Auth Service (Node.js) → PostgreSQL
+├── User Service (FastAPI) → PostgreSQL + Redis
+├── Payment Service (Node.js) → PostgreSQL (isolated DB)
+├── Notification Service (FastAPI) → SQS + SendGrid
+└── Analytics Service (Python) → ClickHouse
+```
+
+### Deployment Process
+
+1. Feature branch → PR → Code review (2 approvals required)
+2. Merge to `develop` → auto-deploy to staging (EKS staging cluster)
+3. QA sign-off → merge to `main` → deploy to production
+4. Production deployments: Tuesdays and Thursdays only (10am IST)
+5. Hotfixes: any time with Engineering Manager approval
+
+### On-Call Rotation
+
+On-call engineers rotate weekly (Monday 9am to Monday 9am).
+P0 incidents: respond within 15 minutes
+P1 incidents: respond within 1 hour
+P2 incidents: respond within 4 hours
+
+Escalation: Engineer → EM → VP Engineering → CTO
+
+### API Rate Limits
+
+- Public API: 100 req/min per IP
+- Authenticated API: 1000 req/min per user
+- Internal services: No rate limit (mTLS authenticated)
+
+### Security Protocols
+
+- All services communicate over mTLS internally
+- Secrets stored in AWS Secrets Manager (never in code)
+- Database credentials rotated every 90 days
+- Penetration testing conducted quarterly by external firm
+- SOC2 Type II certified (last audit: March 2026)
+
+### Current Sprint (Sprint 47)
+
+- [x] Migrate user service to FastAPI
+- [ ] Implement Redis caching layer for user profiles
+- [ ] Add distributed tracing (OpenTelemetry)
+- [ ] Database connection pooling optimization
+- [ ] Load test new payment service (target: 10k TPS)
